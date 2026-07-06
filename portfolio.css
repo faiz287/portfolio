@@ -1,0 +1,544 @@
+html{
+    scroll-behavior: smooth;
+}
+*{
+
+    padding:0px;
+    margin:0px;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: larger;
+    
+}
+#name{
+    color: white;
+    margin:auto;
+     /* font-size: xx-large;  */
+    /* padding-left:150px */
+}
+.navbar{
+    background-color: black;
+    border-radius:10px;
+    border:2px solid black;
+    width:100%;
+    height:60px;
+    align-items:center;
+    display: flex;
+    margin:0px 0px 10px 0px;
+    position:fixed;
+    top:0;
+z-index:10;
+}
+a{
+    margin-left:10px;
+    color: aliceblue;
+    padding-left:10px;
+padding-right:10px;
+text-decoration: none;
+}
+
+
+/* HOme-section */
+
+
+#home{
+    /* position:relative; */
+    justify-content: center;
+    align-items: center;
+    display:flex;
+    height: 100vh;
+}
+.homeset{
+    /* position: absolute; */
+    /* line-height: 500px;
+   top:33%;
+   left:11%; */
+    width:60%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+/* problem */
+h1{
+    line-height:35px;
+    
+    margin-bottom:2.5%;
+}
+p{
+     line-height:25px;
+    /* width:90%; */
+}
+/* p */
+
+img{
+    /* position: absolute; */
+     width:25%;
+    height:270px; 
+    margin-left:40px;
+    border-radius:20px;
+/* top:33%;
+   right:5%; */
+}
+
+
+
+/* about section */
+/* #about{
+   
+    position:relative;
+    height:100vh;
+    overflow: visible;
+    align-items: center;
+} */
+.main{
+    position:absolute;
+    border:2px solid black;
+    width:60vw;
+    top:30%;
+    left:14%;
+}
+.text{
+    margin-left:40%;
+}
+
+#faiz{
+    top:100px;
+    border-radius:5px;
+    position:absolute;
+    height:46%;
+    width:20%;
+    z-index: 2; 
+    top:25%;
+    left:14%; 
+   
+}
+
+
+
+
+/* SKills section */
+
+#skills{
+    position:relative;
+    min-height: 100vh;
+    
+}
+/* #heading{
+    
+     width:90%;
+    top:-30%;
+    left:-37%;
+    position:absolute;
+    transform: rotate(270deg);
+   font-size: 10vh;
+} */
+
+
+.html{
+    position: absolute;
+    align-items: center;
+    border-radius: 7px;
+    border:2px solid black;
+    width:10%;
+    height:20%;
+     left:30%;
+    top:20%;
+    background-color: bisque;
+     animation: htmlmove 2s linear infinite;
+}
+@keyframes htmlmove{
+    0%{left:30%;top:20%;}
+    50%{left:30%;top:23%;}
+    100%{left:30%;top:20%;}
+}
+/* #html{
+    position:absolute;
+     width:20%;
+    height:30%;
+    top:20%;
+    left:8%;
+  
+} */
+.htmlp{
+     position:absolute;
+    font-weight: bolder;
+    font-size: x-large;
+    bottom:28%;
+     left:28%;
+}
+
+
+
+
+.css{
+
+ position: absolute;
+    align-items: center;
+    border-radius: 7px;
+    border:2px solid black;
+    width:10%;
+    height:20%;
+     left:50%;
+    top:20%;
+    background-color: honeydew;
+    animation: cssmove 2s linear infinite;
+}
+@keyframes cssmove{
+    0%{left:50%;top:20%;}
+    50%{left:50%;top:23%;}
+    100%{left:50%;top:20%;}
+}
+.cssc{
+  position:absolute;
+     width:20%;
+    height:30%;
+    top:20%;
+    left:8%;
+
+}
+.cssp{
+
+ position:absolute;
+    font-weight: bolder;
+    font-size: x-large;
+    bottom:28%;
+     left:33%;
+
+}
+
+
+.java{
+    
+ position: absolute;
+    align-items: center;
+    border-radius: 7px;
+    border:2px solid black;
+    width:10%;
+    height:20%;
+     left:70%;
+    top:20%;
+    background-color: lightblue;
+    
+    animation: javamove 2s linear infinite;
+}
+@keyframes javamove{
+    0%{left:70%;top:20%;}
+    50%{left:70%;top:23%;}
+    100%{left:70%;top:20%;}
+}
+
+.javac{
+       position:absolute;
+     width:20%;
+    height:30%;
+    top:20%;
+    left:8%;
+}
+
+.javap{
+
+ position:absolute;
+    font-weight: bolder;
+    font-size: x-large;
+    bottom:28%;
+     left:33%;
+
+}
+
+
+
+.c{
+     position: absolute;
+    align-items: center;
+    border-radius: 7px;
+    border:2px solid black;
+    width:10%;
+    height:20%;
+     left:40%;
+    top:60%;
+    background-color: azure;
+    animation: cmove 2s linear infinite;
+}
+@keyframes cmove{
+    0%{left:40%;top:60%;}
+    50%{left:40%;top:63%;}
+    100%{left:40%;top:60%;}
+}
+
+
+.cc{
+        position:absolute;
+     width:20%;
+    height:30%;
+    top:20%;
+    left:8%;
+
+}
+.cp{
+     position:absolute;
+    font-weight: bolder;
+    font-size: x-large;
+    bottom:28%;
+     left:33%;
+
+}
+
+
+
+
+.python{
+    position: absolute;
+    align-items: center;
+    border-radius: 7px;
+    border:2px solid black;
+    width:10%;
+    height:20%;
+     left:60%;
+    top:60%;
+    background-color: lightgrey;
+    animation: pythmove 2s linear infinite;
+}
+@keyframes pythmove{
+    0%{left:60%;top:60%;}
+    50%{left:60%;top:63%;}
+    100%{left:60%;top:60%;}
+}
+
+.pythonc{
+   position:absolute;
+     width:20%;
+    height:30%;
+    top:20%;
+    left:8%;
+
+    
+}
+.pythonp{
+     position:absolute;
+    font-weight: bolder;
+    font-size: x-large;
+    bottom:28%;
+     left:25%;
+
+}
+
+
+
+/* 
+portfolio */
+
+
+#portfolio{
+    min-height: 100vh;
+    position: relative;
+}
+.heading2{
+    font-size: 7vh;
+    position: absolute;
+    top:12%;
+    left:39%;
+    
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.p1{
+     position: absolute;
+    
+    border-radius: 7px;
+    
+    width:25%;
+    height:40%;
+     left:15%;
+    top:20%;
+    
+
+}
+.p1c{
+    position: absolute;
+    width:100%;
+    height: 70%;
+    top:-1%;
+}
+.p1p{
+    top:70%;
+    font-weight: bolder;
+position: absolute;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+
+
+.p2{
+     position: absolute;
+    
+    border-radius: 7px;
+    
+    width:25%;
+    height:40%;
+     left:55%;
+    top:20%;
+    
+
+}
+.p2c{
+    position: absolute;
+    width:100%;
+    height: 70%;
+    top:-1%;
+}
+.p2p{
+    top:70%;
+    font-weight: bolder;
+position: absolute;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+
+.p3{
+     position: absolute;
+    
+    border-radius: 7px;
+    
+    width:25%;
+    height:40%;
+     left:15%;
+    top:65%;
+    
+
+}
+.p3c{
+    position: absolute;
+    width:100%;
+    height: 70%;
+    top:-1%;
+}
+.p3p{
+    top:70%;
+    font-weight: bolder;
+position: absolute;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+.p4{
+     position: absolute;
+    
+    border-radius: 7px;
+    
+    width:25%;
+    height:40%;
+     left:55%;
+    top:65%;
+    
+
+}
+.p4c{
+    position: absolute;
+    width:100%;
+    height: 70%;
+    top:-1%;
+}
+.p4p{
+    top:70%;
+    font-weight: bolder;
+position: absolute;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+
+
+/* contact */
+#contact{
+    min-height:50vh;
+    position:relative;
+}
+
+main{
+    position: absolute;
+    background-color: white;
+    width:100vw;
+    height:62vh;
+    top:10%;
+   
+}
+#contacth{
+    position: absolute;
+    top:10%;
+    color:black;
+    left:40%;
+}
+
+#insta{
+    position: absolute;
+    top:24%;
+    width:2%;
+    height:5%;
+    left:39%;
+}
+
+#facebook{
+    position: absolute;
+    top:24%;
+    width:2%;
+    height:5%;
+    left:43%;
+}
+
+#linked{
+    position: absolute;
+    top:24%;
+    width:2%;
+    height:5%;
+    left:47%;
+}
+
+.phone{
+     position: absolute;
+    top:54%;
+    width:5%;
+    height:12%;
+    left:20%;
+}
+.phonen{
+    position: absolute;
+    top:59%;
+    width:5%;
+    height:12%;
+    left:28%;
+
+}
+
+.email{
+      position: absolute;
+    top:54%;
+    width:5%;
+    height:12%;
+    left:50%;
+}
+
+.emailn{
+    position: absolute;
+    top:59%;
+    width:5%;
+    height:12%;
+    left:58.5%;
+
+}
+
+footer{
+    bottom:-34%;
+    position:absolute;
+    width:100vw;
+    height:10vh;
+   
+    background-color: grey;
+}
+
+.foot{
+    position:absolute;
+    color:white;
+    left:40%;
+    top:30%;
+}
